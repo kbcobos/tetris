@@ -1,0 +1,5 @@
+data/firebase_credentials.json
+data/local_records.json
+data/prefs.json
+__pycache__/
+*.pyc
