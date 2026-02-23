@@ -31,8 +31,8 @@ Un Tetris oscuro y atmosférico construido con Python y pygame, con récords, si
 ### 1. Clona el repositorio
 
 ```bash
-git clone https://github.com/TU_USUARIO/tetris-emo.git
-cd tetris-emo
+git clone https://github.com/TU_USUARIO/tetris-dark.git
+cd tetris-dark
 ```
 
 ### 2. Instala las dependencias
