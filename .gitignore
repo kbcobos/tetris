@@ -3,3 +3,10 @@ data/local_records.json
 data/prefs.json
 __pycache__/
 *.pyc
+assets/music/*.mp3
+assets/music/*.ogg
+assets/music/*.wav
+assets/fonts/*.ttf
+assets/fonts/*.otf
+assets/sounds/*.wav
+assets/sounds/*.ogg
