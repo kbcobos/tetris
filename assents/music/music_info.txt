@@ -1,0 +1,35 @@
+══════════════════════════════════════════════
+  MÚSICA — Instrucciones
+══════════════════════════════════════════════
+
+Coloca aquí tus archivos de música renombrados así:
+
+  level_1.mp3   →  suena desde el nivel 1
+  level_2.mp3   →  suena desde el nivel 3
+  level_3.mp3   →  suena desde el nivel 5
+  level_4.mp3   →  suena desde el nivel 7
+  level_5.mp3   →  suena desde el nivel 9
+  level_6.mp3   →  suena desde el nivel 11
+  level_7.mp3   →  suena desde el nivel 13
+
+FORMATOS COMPATIBLES:
+  .mp3   (recomendado, el más común)
+  .ogg   (mejor rendimiento)
+  .wav   (sin compresión, archivos grandes)
+  .m4a / .aac  (no soportado por pygame)
+
+CONVERSIÓN GRATUITA:
+  Si tienes .m4a (iPhone/iTunes) → convierte en https://cloudconvert.com
+  O con VLC: Medios → Convertir/Guardar → formato MP3
+
+NOTAS:
+  • No es obligatorio tener los 7 archivos. Si falta alguno, se repite
+    el último disponible.
+  • Si la carpeta está vacía, el juego corre en silencio sin errores.
+  • Puedes cambiar el volumen con la tecla M (mute/unmute) durante el juego.
+  • El nivel de volumen se puede ajustar en settings.py → MUSIC_VOLUME (0.0 a 1.0)
+
+SUGERENCIAS DE MOOD EMO/DARK:
+  Nivel 1-2:  algo lento y atmosférico
+  Nivel 3-4:  más intenso
+  Nivel 5+:   rápido y caótico

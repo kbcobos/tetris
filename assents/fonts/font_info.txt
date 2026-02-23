@@ -1,0 +1,24 @@
+══════════════════════════════════════════════
+  FUENTES — Instrucciones
+══════════════════════════════════════════════
+
+El juego funciona sin fuente personalizada (usa monospace del sistema).
+Para una estética más emo/oscura, puedes agregar una fuente .ttf o .otf aquí.
+
+CÓMO USARLA:
+  1. Descarga una fuente gratuita con licencia OFL o similar.
+  2. Renómbrala a: emo.ttf  (o emo.otf)
+  3. Colócala en esta carpeta: assets/fonts/
+  4. El juego la detectará automáticamente al iniciar.
+
+FUENTES RECOMENDADAS (gratuitas):
+  • "VCR OSD Mono"     → https://www.dafont.com/vcr-osd-mono.font
+  • "Press Start 2P"  → https://fonts.google.com/specimen/Press+Start+2P
+  • "Share Tech Mono" → https://fonts.google.com/specimen/Share+Tech+Mono
+  • "Orbitron"         → https://fonts.google.com/specimen/Orbitron
+
+NOTA SOBRE RUSO:
+  Si usas el idioma Ruso (cirílico), asegúrate de que la fuente elegida
+  incluya caracteres cirílicos. Las fuentes de Google Fonts suelen incluirlos.
+  Si la fuente no los soporta, el juego usará automáticamente la fuente
+  del sistema como fallback para ese idioma.

@@ -1,0 +1,23 @@
+══════════════════════════════════════════════
+  EFECTOS DE SONIDO — Instrucciones
+══════════════════════════════════════════════
+
+(Funcionalidad opcional — el juego corre sin estos archivos)
+
+Si quieres agregar efectos de sonido en el futuro,
+coloca aquí archivos .wav o .ogg con estos nombres:
+
+  line_clear.wav    →  al eliminar una o más líneas
+  tetris.wav        →  al eliminar 4 líneas a la vez
+  level_up.wav      →  al subir de nivel
+  game_over.wav     →  al perder
+  piece_lock.wav    →  al fijar una pieza
+  piece_move.wav    →  al mover una pieza
+  piece_rotate.wav  →  al rotar una pieza
+
+FORMATO RECOMENDADO:
+  .wav  o  .ogg  (ambos funcionan con pygame)
+
+SONIDOS GRATUITOS:
+  https://freesound.org  (licencias Creative Commons)
+  https://opengameart.org
